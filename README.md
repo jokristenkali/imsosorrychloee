@@ -1,1 +1,4 @@
-# imsosorrychloee
+# imsosorrychloee/
+│
+├── index.html
+├── sorrychloe.jpeg
